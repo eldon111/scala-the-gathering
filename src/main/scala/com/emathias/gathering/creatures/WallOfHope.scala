@@ -8,10 +8,10 @@ class WallOfHope {
     name = "Wall of Hope",
 //    abilities = List(DEFENDER),
     abilities = Set(
-      StaticAbility(SELF),
+//      StaticAbility(SELF),
       TriggeredAbility(DAMAGE_RECEIVED, Spell(GAIN_LIFE, CONTROLLER))
     ),
-    cost = BasicManaCost(PLAINS, 1),
+    cost = new BasicManaCost(Plains()),
     power = 0,
     toughness = 3)
 }

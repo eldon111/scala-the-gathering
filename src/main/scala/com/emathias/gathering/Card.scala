@@ -8,7 +8,7 @@ trait Card extends Entity {
 
   def colors = {
     if (cost.manaTypes.size > 1) {
-      cost.manaTypes - COLORLESS
+      cost.manaTypes - Colorless()
     } else {
       cost.manaTypes
     }
