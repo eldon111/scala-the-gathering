@@ -1,9 +1,10 @@
 package com.emathias.gathering.creatures
 
 import com.emathias.gathering._
+import com.emathias.gathering.abilities.TriggeredAbility
 
-class WallOfHope {
-  def wallOfHope = Creature(
+object WallOfHope {
+  def create = Creature(
     owner = Player("Eldon"),
     name = "Wall of Hope",
 //    abilities = List(DEFENDER),

@@ -1,4 +1,6 @@
-package com.emathias.gathering
+package com.emathias.gathering.abilities
+
+import com.emathias.gathering.phases.{ANY, Phase}
 
 sealed trait Ability {
   def phases: Set[Phase]

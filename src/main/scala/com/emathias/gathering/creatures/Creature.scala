@@ -1,6 +1,7 @@
 package com.emathias.gathering.creatures
 
-import com.emathias.gathering.{Ability, Card, Cost, Player}
+import com.emathias.gathering.abilities.Ability
+import com.emathias.gathering.{Card, Cost, Player}
 
 case class Creature(override val owner: Player,
                     override val name: String,
@@ -9,6 +10,4 @@ case class Creature(override val owner: Player,
                     power: Int,
                     toughness: Int)
     extends Card {
-
-  def isFlying(): Boolean = false
 }

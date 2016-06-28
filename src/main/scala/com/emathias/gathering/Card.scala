@@ -1,5 +1,7 @@
 package com.emathias.gathering
 
+import com.emathias.gathering.abilities.Ability
+
 trait Card extends Entity {
   def owner: Player
   def name: String
